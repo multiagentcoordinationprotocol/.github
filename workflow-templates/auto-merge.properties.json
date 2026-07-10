@@ -1,0 +1,6 @@
+{
+  "name": "MACP auto-merge (Dependabot)",
+  "description": "Auto-merge Dependabot patch/minor PRs once required checks pass; majors held. Calls macp-ci@v1.",
+  "iconName": "octicon git-merge",
+  "categories": ["Automation", "Dependency management"]
+}
