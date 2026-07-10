@@ -1,0 +1,6 @@
+{
+  "name": "MACP bump macp-proto (event-driven)",
+  "description": "Consume a new macp-proto release (proto-released dispatch): bump manifest + lockfile, open PR, arm auto-merge. Set ecosystem/package per repo. Calls macp-ci@v1.",
+  "iconName": "octicon package-dependencies",
+  "categories": ["Automation", "Dependency management"]
+}
